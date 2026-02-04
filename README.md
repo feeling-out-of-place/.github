@@ -1,1 +1,3 @@
-# .github
+# *Why Feeling OUT OF PLACE Is Actually Your BIGGEST STRENGTH*
+## *Do you constantly feel out of place, even when you’re doing everything “right”? It's not brokenness—it's depth. Discover the surprising psychology behind chronic "outsider" feelings and how your sensitivity is secretly your greatest asset. It’s secretly a sign of growth, awareness, and power. Deep, relatable, and eye-opening.* [More details…](https://spiritualkhazaana.com/web-stories/why-feeling-out-of-place/)
+## #outofplace #feeloutofplace #dontbelong #monachopsis #emotionaldepth #sensitivity #outsiderfeeling #feelingoutofplacemeaning #neverfeelinglikeIbelong #whyIdontfitinanywhere #emotionalloneliness #identityconfusion
